@@ -1,5 +1,5 @@
-const CACHE = 'viajes-tiesos-v1';
-const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './laponia/', './laponia/index.html'];
+const CACHE = 'viajes-tiesos-v2';
+const SHELL = ['./', './index.html', './manifest.json', './icon.svg', './laponia/', './laponia/index.html', './assets/travel-journal-hero.jpg', './assets/paris-copenhagen-postcard.jpg', './assets/lapland-postcard.jpg'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil((async () => {
   const keys = await caches.keys();
